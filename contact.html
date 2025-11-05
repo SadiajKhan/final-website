@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KARACHI CATTLE RANCH</title>
+    <link rel="shortcut icon" href="./IMAGES/website-logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+   <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+
+</head>
+<body>
+
+ <!-- NavBar Layout Start -->
+
+  <nav class="navbar navbar-expand-lg navbar-light text-dark  " style="background-color: yellow; ">
+  <div class="container-fluid ">
+    <img  style="width: 50px; margin-left: 20px;" src="./IMAGES/website-logo.jpg" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active " aria-current="page" style="font-size: 22px;  color: orangered; margin-left: 50px; " href="./index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " style="font-size: 22px;  color: orangered; margin-left: 50px; " href="./about.html">About Cattle</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link " style="font-size: 22px;  color: orangered; margin-left: 50px; " href="./facillities.html">facillities</a>
+        </li>
+
+        <li>
+      <a style="font-size: 22px;  color: orangered; margin-left: 50px; " href="#">Services ▼</a>
+      <div class="dropdown">
+        <a style="color: orangered;" href="cattleSales.html">Cattle Sales</a>
+        <a style="color: orangered;" href="Palai Services.html">Palai Services</a>
+      </div>
+    </li>
+        <li class="nav-item">
+          <a class="nav-link " style="font-size: 22px;  color: orangered; margin-left: 50px; " href="./gallery.html">Gallery</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link " style="font-size: 22px; color: orangered; margin-left: 50px; " href="./contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <!-- NavBar Layout End -->
+
+<!-- Images Layout Start -->
+
+  <div class="about-header">
+    <div class="overlay"></div>
+    <div class="image-slider ">
+      <img src="./IMAGES/cow-1.jpg" alt="Cattle 1">
+      <img src="./IMAGES/cow-2.jpg" alt="Cattle 2">
+      <img src="./IMAGES/sheep-1.jpg" alt="Cattle 3">
+      <img src="./IMAGES/cow-3.jpg" alt="Cattle 4">
+      <img src="./IMAGES/sheep-3.jpg" alt="Cattle 5">
+      <img src="./IMAGES/cow-5.jpg" alt="Cattle 6">
+    </div>
+    <div class="about-title">
+      <h1>Contact Us</h1>
+    </div>
+</div>
+
+<!-- Contact Layout Start -->
+
+ <div class="container my-5" >
+      <div class="row align-items-center">
+          <div class="col-md-6">
+              <h3 class="ques" style="color: #1e5631; font-weight: bold;">Have any questions or concerns? We're always ready to help!</h3>
+              <h4 class="text-secondary">Contact us at</h4>
+              <p class="fs-5" style="color: #1e5631;"><i class="bi bi-telephone-fill"></i> <strong>Phone:</strong> 012-34567891</p>
+              <h4 class="text-secondary">or send us an email to:</h4>
+              <p class="fs-5" style="color: #1e5631;"><i class="bi bi-envelope-fill"></i> <strong>Email:</strong> Karachi@cattleRanch.com</p>
+          </div>
+          
+          <div class="col-md-6">
+            <form id="contactForm" class="shadow p-4 rounded border border-1 border-light">
+              <h2 class="feedback-heading">Write Your Feedback</h2>
+              <p class="feedback-text">We'd love to hear from you! Share your thoughts, suggestions, or experiences with Karachi Cattle Ranch.</p>
+
+        <div class="mb-3">
+          <label for="name" class="form-label" style="color: #1e5631;">Name:</label>
+          <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label" style="color: #1e5631;">Email:</label>
+          <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+        </div>
+
+        <!-- <div class="mb-3">
+          <label for="password" class="form-label" style="color: #1e5631;">Password:</label>
+          <input type="password" id="password" class="form-control" placeholder="Enter your password" required>
+        </div> -->
+
+        <div class="mb-3">
+          <label for="message" class="form-label" style="color: #1e5631;">Message:</label>
+          <textarea id="message" class="form-control" rows="4" placeholder="Write your message"></textarea>
+        </div>
+
+        <button type="submit" class="btn" style="border:2px solid #1e5631; background-color: #1e5631; color: white;">Submit</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Layout End -->
+
+<!-- Footer Section Start -->
+
+  <footer class="footer-sec text-dark pt-5">
+    <div class="container">
+      <div class="row text-center text-md-start">
+
+        <div class="col-md-4 mb-4">
+          <img src="./IMAGES/website-logo.jpg" alt="" class="footer-logo mb-3">
+          <p style="color: orangered">"We don't follow the trends instead we are Trendsetters."</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold mb-3 text-dark " >Explore</h5>
+          <ul class="list-unstyled">
+            <li><a href="./index.html" class="footer-link">Home</a></li>
+            <li><a href="./about.html" class="footer-link">About Karachi Cattle Ranch</a></li>
+            <li><a href="./contact.html" class="footer-link">Contact</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+          </ul>
+ </div>
+
+        <div class="cnt-text col-md-4 mb-4">
+          <h5 class="fw-bold mb-3 text-dark">Contact</h5>
+          <p style="color: orangered" >Phone: +92 123456789</p>
+          <p style="color: orangered">Email: Karachi@cattleRanch.com</p>
+          <p style="color: orangered">Karachi Cattle Ranch, Main Super Highway M9,<br> , Karachi.</p>
+          <div class="social-icons mt-3">
+            <a href="#" class="me-2"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="me-2"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-btm text-center text-dark py-3 mt-4">
+      © All Copyright 2025 | Designed & Developed by <span class="fw-bold">Sadia Khan</span>
+    </div>
+  </footer>
+
+  <!-- Footer Section End -->
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script src="app.js"></script>
+    </body>
+</html>
